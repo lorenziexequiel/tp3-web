@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 1 - Flexbox</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>Ejercicio 1</h1>
+      <p>Maquetación con Flexbox y JavaScript común</p>
+    </header>
+
+    <main class="container">
+      <a class="back-link" href="index.html">← Volver al inicio</a>
+
+      <section class="panel">
+        <h2>Lenguajes y tecnologías</h2>
+        <p>
+          Las tarjetas se generan desde un arreglo de JavaScript.
+          Los botones modifican dinámicamente la vista.
+        </p>
+
+        <div class="actions">
+          <button id="btnTodos">Mostrar todos</button>
+          <button id="btnFrontend">Filtrar Frontend</button>
+          <button id="btnOrdenar">Ordenar por nivel</button>
+          <button id="btnResaltar">Resaltar avanzados</button>
+        </div>
+      </section>
+
+      <section id="contenedorTarjetas" class="cards-container"></section>
+    </main>
+
+    <footer class="footer">
+      <p>Uso de display flex, flex-wrap, gap, justify-content y align-items.</p>
+    </footer>
+
+    <script src="js/flexbox.js"></script>
+  </body>
+</html>
