@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 2 - Personas</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>Ejercicio 2</h1>
+      <p>Formulario y tabla con JavaScript común</p>
+    </header>
+
+    <main class="container">
+      <a class="back-link" href="index.html">← Volver al inicio</a>
+
+      <section class="panel">
+        <h2>Cargar persona</h2>
+
+        <form id="formPersona" class="form-grid">
+          <div>
+            <label for="nombre">Nombre</label>
+            <input id="nombre" type="text" required />
+          </div>
+
+          <div>
+            <label for="apellido">Apellido</label>
+            <input id="apellido" type="text" required />
+          </div>
+
+          <div>
+            <label for="edad">Edad</label>
+            <input id="edad" type="number" min="1" required />
+          </div>
+
+          <div>
+            <label for="altura">Altura en metros</label>
+            <input id="altura" type="number" min="0.1" step="0.01" placeholder="Ej: 1.75" required />
+          </div>
+
+          <div>
+            <label for="peso">Peso en kg</label>
+            <input id="peso" type="number" min="1" step="0.1" required />
+          </div>
+
+          <button type="submit">Agregar persona</button>
+        </form>
+
+        <p id="mensaje" class="message"></p>
+      </section>
+
+      <section class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Apellido</th>
+              <th>Edad</th>
+              <th>Altura</th>
+              <th>Peso</th>
+              <th>IMC</th>
+              <th>Acción</th>
+            </tr>
+          </thead>
+          <tbody id="tablaPersonas"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="js/personas.js"></script>
+  </body>
+</html>
